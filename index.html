@@ -1,0 +1,1043 @@
+<html class="light dark" lang="hu"><head>
+
+<script class="injected-ffc2e83d85">
+(function(){'use strict';function q(b){var c=0;return function(){return c<b.length?{done:!1,value:b[c++]}:{done:!0}}}function t(b){var c=typeof Symbol!="undefined"&&Symbol.iterator&&b[Symbol.iterator];if(c)return c.call(b);if(typeof b.length=="number")return{next:q(b)};throw Error(String(b)+" is not an iterable or ArrayLike");}var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,c,g){if(b==Array.prototype||b==Object.prototype)return b;b[c]=g.value;return b};
+function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var c=0;c<b.length;++c){var g=b[c];if(g&&g.Math==Math)return g}throw Error("Cannot find global object");}var w=v(this);function x(b,c){if(c)a:{var g=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var l=b[h];if(!(l in g))break a;g=g[l]}b=b[b.length-1];h=g[b];c=c(h);c!=h&&c!=null&&u(g,b,{configurable:!0,writable:!0,value:c})}}
+function y(){this.j=!1;this.g=null;this.u=void 0;this.h=1;this.v=this.l=0;this.i=null}function z(b){if(b.j)throw new TypeError("Generator is already running");b.j=!0}y.prototype.o=function(b){this.u=b};function A(b,c){b.i={I:c,J:!0};b.h=b.l||b.v}y.prototype.return=function(b){this.i={return:b};this.h=this.v};function B(b){this.g=new y;this.h=b}function E(b,c){z(b.g);var g=b.g.g;if(g)return F(b,"return"in g?g["return"]:function(h){return{value:h,done:!0}},c,b.g.return);b.g.return(c);return G(b)}
+function F(b,c,g,h){try{var l=c.call(b.g.g,g);if(!(l instanceof Object))throw new TypeError("Iterator result "+l+" is not an object");if(!l.done)return b.g.j=!1,l;var m=l.value}catch(f){return b.g.g=null,A(b.g,f),G(b)}b.g.g=null;h.call(b.g,m);return G(b)}function G(b){for(;b.g.h;)try{var c=b.h(b.g);if(c)return b.g.j=!1,{value:c.value,done:!1}}catch(g){b.g.u=void 0,A(b.g,g)}b.g.j=!1;if(b.g.i){c=b.g.i;b.g.i=null;if(c.J)throw c.I;return{value:c.return,done:!0}}return{value:void 0,done:!0}}
+function H(b){this.next=function(c){z(b.g);b.g.g?c=F(b,b.g.g.next,c,b.g.o):(b.g.o(c),c=G(b));return c};this.throw=function(c){z(b.g);b.g.g?c=F(b,b.g.g["throw"],c,b.g.o):(A(b.g,c),c=G(b));return c};this.return=function(c){return E(b,c)};this[Symbol.iterator]=function(){return this}}function I(b){function c(h){return b.next(h)}function g(h){return b.throw(h)}return new Promise(function(h,l){function m(f){f.done?h(f.value):Promise.resolve(f.value).then(c,g).then(m,l)}m(b.next())})}
+x("Symbol",function(b){function c(m){if(this instanceof c)throw new TypeError("Symbol is not a constructor");return new g(h+(m||"")+"_"+l++,m)}function g(m,f){this.g=m;u(this,"description",{configurable:!0,writable:!0,value:f})}if(b)return b;g.prototype.toString=function(){return this.g};var h="jscomp_symbol_"+(Math.random()*1E9>>>0)+"_",l=0;return c});
+x("Symbol.iterator",function(b){if(b)return b;b=Symbol("Symbol.iterator");u(Array.prototype,b,{configurable:!0,writable:!0,value:function(){return J(q(this))}});return b});function J(b){b={next:b};b[Symbol.iterator]=function(){return this};return b}
+x("Promise",function(b){function c(f){this.h=0;this.i=void 0;this.g=[];this.u=!1;var a=this.j();try{f(a.resolve,a.reject)}catch(d){a.reject(d)}}function g(){this.g=null}function h(f){return f instanceof c?f:new c(function(a){a(f)})}if(b)return b;g.prototype.h=function(f){if(this.g==null){this.g=[];var a=this;this.i(function(){a.l()})}this.g.push(f)};var l=w.setTimeout;g.prototype.i=function(f){l(f,0)};g.prototype.l=function(){for(;this.g&&this.g.length;){var f=this.g;this.g=[];for(var a=0;a<f.length;++a){var d=
+f[a];f[a]=null;try{d()}catch(e){this.j(e)}}}this.g=null};g.prototype.j=function(f){this.i(function(){throw f;})};c.prototype.j=function(){function f(e){return function(k){d||(d=!0,e.call(a,k))}}var a=this,d=!1;return{resolve:f(this.D),reject:f(this.l)}};c.prototype.D=function(f){if(f===this)this.l(new TypeError("A Promise cannot resolve to itself"));else if(f instanceof c)this.G(f);else{a:switch(typeof f){case "object":var a=f!=null;break a;case "function":a=!0;break a;default:a=!1}a?this.C(f):this.o(f)}};
+c.prototype.C=function(f){var a=void 0;try{a=f.then}catch(d){this.l(d);return}typeof a=="function"?this.H(a,f):this.o(f)};c.prototype.l=function(f){this.v(2,f)};c.prototype.o=function(f){this.v(1,f)};c.prototype.v=function(f,a){if(this.h!=0)throw Error("Cannot settle("+f+", "+a+"): Promise already settled in state"+this.h);this.h=f;this.i=a;this.h===2&&this.F();this.K()};c.prototype.F=function(){var f=this;l(function(){if(f.B()){var a=w.console;typeof a!=="undefined"&&a.error(f.i)}},1)};c.prototype.B=
+function(){if(this.u)return!1;var f=w.CustomEvent,a=w.Event,d=w.dispatchEvent;if(typeof d==="undefined")return!0;typeof f==="function"?f=new f("unhandledrejection",{cancelable:!0}):typeof a==="function"?f=new a("unhandledrejection",{cancelable:!0}):(f=w.document.createEvent("CustomEvent"),f.initCustomEvent("unhandledrejection",!1,!0,f));f.promise=this;f.reason=this.i;return d(f)};c.prototype.K=function(){if(this.g!=null){for(var f=0;f<this.g.length;++f)m.h(this.g[f]);this.g=null}};var m=new g;c.prototype.G=
+function(f){var a=this.j();f.A(a.resolve,a.reject)};c.prototype.H=function(f,a){var d=this.j();try{f.call(a,d.resolve,d.reject)}catch(e){d.reject(e)}};c.prototype.then=function(f,a){function d(n,r){return typeof n=="function"?function(C){try{e(n(C))}catch(D){k(D)}}:r}var e,k,p=new c(function(n,r){e=n;k=r});this.A(d(f,e),d(a,k));return p};c.prototype.catch=function(f){return this.then(void 0,f)};c.prototype.A=function(f,a){function d(){switch(e.h){case 1:f(e.i);break;case 2:a(e.i);break;default:throw Error("Unexpected state: "+
+e.h);}}var e=this;this.g==null?m.h(d):this.g.push(d);this.u=!0};c.resolve=h;c.reject=function(f){return new c(function(a,d){d(f)})};c.race=function(f){return new c(function(a,d){for(var e=t(f),k=e.next();!k.done;k=e.next())h(k.value).A(a,d)})};c.all=function(f){var a=t(f),d=a.next();return d.done?h([]):new c(function(e,k){function p(C){return function(D){n[C]=D;r--;r==0&&e(n)}}var n=[],r=0;do n.push(void 0),r++,h(d.value).A(p(n.length-1),k),d=a.next();while(!d.done)})};return c});
+function K(b,c){return Object.prototype.hasOwnProperty.call(b,c)}x("Object.is",function(b){return b?b:function(c,g){return c===g?c!==0||1/c===1/g:c!==c&&g!==g}});x("Array.prototype.includes",function(b){return b?b:function(c,g){var h=this;h instanceof String&&(h=String(h));var l=h.length;g=g||0;for(g<0&&(g=Math.max(g+l,0));g<l;g++){var m=h[g];if(m===c||Object.is(m,c))return!0}return!1}});
+x("String.prototype.includes",function(b){return b?b:function(c,g){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(c instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(c,g||0)!==-1}});
+x("WeakMap",function(b){function c(d){this.g=(a+=Math.random()+1).toString();if(d){d=t(d);for(var e;!(e=d.next()).done;)e=e.value,this.set(e[0],e[1])}}function g(){}function h(d){var e=typeof d;return e==="object"&&d!==null||e==="function"}function l(d){if(!K(d,f)){var e=new g;u(d,f,{value:e})}}function m(d){var e=Object[d];e&&(Object[d]=function(k){if(k instanceof g)return k;Object.isExtensible(k)&&l(k);return e(k)})}if(function(){if(!b||!Object.seal)return!1;try{var d=Object.seal({}),e=Object.seal({}),
+k=new b([[d,2],[e,3]]);if(k.get(d)!=2||k.get(e)!=3)return!1;k.delete(d);k.set(e,4);return!k.has(d)&&k.get(e)==4}catch(p){return!1}}())return b;var f="$jscomp_hidden_"+Math.random();m("freeze");m("preventExtensions");m("seal");var a=0;c.prototype.set=function(d,e){if(!h(d))throw Error("Invalid WeakMap key");l(d);if(!K(d,f))throw Error("WeakMap key fail: "+d);d[f][this.g]=e;return this};c.prototype.get=function(d){return h(d)&&K(d,f)?d[f][this.g]:void 0};c.prototype.has=function(d){return h(d)&&K(d,
+f)&&K(d[f],this.g)};c.prototype.delete=function(d){return h(d)&&K(d,f)&&K(d[f],this.g)?delete d[f][this.g]:!1};return c});
+x("Map",function(b){function c(){var a={};return a.m=a.next=a.head=a}function g(a,d){var e=a[1];return J(function(){if(e){for(;e.head!=a[1];)e=e.m;for(;e.next!=e.head;)return e=e.next,{done:!1,value:d(e)};e=null}return{done:!0,value:void 0}})}function h(a,d){var e=d&&typeof d;e=="object"||e=="function"?m.has(d)?e=m.get(d):(e=""+ ++f,m.set(d,e)):e="p_"+d;var k=a[0][e];if(k&&K(a[0],e))for(a=0;a<k.length;a++){var p=k[a];if(d!==d&&p.key!==p.key||d===p.key)return{id:e,list:k,index:a,entry:p}}return{id:e,
+list:k,index:-1,entry:void 0}}function l(a){this[0]={};this[1]=c();this.size=0;if(a){a=t(a);for(var d;!(d=a.next()).done;)d=d.value,this.set(d[0],d[1])}}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var a=Object.seal({x:4}),d=new b(t([[a,"s"]]));if(d.get(a)!="s"||d.size!=1||d.get({x:4})||d.set({x:4},"t")!=d||d.size!=2)return!1;var e=d.entries(),k=e.next();if(k.done||k.value[0]!=a||k.value[1]!="s")return!1;k=e.next();return k.done||k.value[0].x!=
+4||k.value[1]!="t"||!e.next().done?!1:!0}catch(p){return!1}}())return b;var m=new WeakMap;l.prototype.set=function(a,d){a=a===0?0:a;var e=h(this,a);e.list||(e.list=this[0][e.id]=[]);e.entry?e.entry.value=d:(e.entry={next:this[1],m:this[1].m,head:this[1],key:a,value:d},e.list.push(e.entry),this[1].m.next=e.entry,this[1].m=e.entry,this.size++);return this};l.prototype.delete=function(a){a=h(this,a);return a.entry&&a.list?(a.list.splice(a.index,1),a.list.length||delete this[0][a.id],a.entry.m.next=a.entry.next,
+a.entry.next.m=a.entry.m,a.entry.head=null,this.size--,!0):!1};l.prototype.clear=function(){this[0]={};this[1]=this[1].m=c();this.size=0};l.prototype.has=function(a){return!!h(this,a).entry};l.prototype.get=function(a){return(a=h(this,a).entry)&&a.value};l.prototype.entries=function(){return g(this,function(a){return[a.key,a.value]})};l.prototype.keys=function(){return g(this,function(a){return a.key})};l.prototype.values=function(){return g(this,function(a){return a.value})};l.prototype.forEach=
+function(a,d){for(var e=this.entries(),k;!(k=e.next()).done;)k=k.value,a.call(d,k[1],k[0],this)};l.prototype[Symbol.iterator]=l.prototype.entries;var f=0;return l});
+x("Set",function(b){function c(g){this.g=new Map;if(g){g=t(g);for(var h;!(h=g.next()).done;)this.add(h.value)}this.size=this.g.size}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var g=Object.seal({x:4}),h=new b(t([g]));if(!h.has(g)||h.size!=1||h.add(g)!=h||h.size!=1||h.add({x:4})!=h||h.size!=2)return!1;var l=h.entries(),m=l.next();if(m.done||m.value[0]!=g||m.value[1]!=g)return!1;m=l.next();return m.done||m.value[0]==g||m.value[0].x!=4||
+m.value[1]!=m.value[0]?!1:l.next().done}catch(f){return!1}}())return b;c.prototype.add=function(g){g=g===0?0:g;this.g.set(g,g);this.size=this.g.size;return this};c.prototype.delete=function(g){g=this.g.delete(g);this.size=this.g.size;return g};c.prototype.clear=function(){this.g.clear();this.size=0};c.prototype.has=function(g){return this.g.has(g)};c.prototype.entries=function(){return this.g.entries()};c.prototype.values=function(){return this.g.values()};c.prototype.keys=c.prototype.values;c.prototype[Symbol.iterator]=
+c.prototype.values;c.prototype.forEach=function(g,h){var l=this;this.g.forEach(function(m){return g.call(h,m,m,l)})};return c});(function(){function b(){return m?Promise.resolve(m):f?f:f=fetch("https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json").then(function(a){if(!a.ok)throw Error("HTTP error! status: "+a.status+" fetching https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json");return a.json()}).then(function(a){if(!Array.isArray(a))throw new TypeError("Fetched icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json is not an array.");
+return m=a}).catch(function(a){console.error("IconChecker: Failed to load valid icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json.",a);f=null;throw a;})}function c(a){var d,e,k,p;return I(new H(new B(function(n){switch(n.h){case 1:d=(a.textContent||"").trim();if(!d||a.classList.contains("js-replaced-missing-icon")&&d==="radio_button_unchecked")return n.return();e=window.getComputedStyle(a);if(e.display==="none"||e.visibility==="hidden")return n.return();
+n.l=2;var r=b();n.h=4;return{value:r};case 4:k=n.u;n.h=3;n.l=0;break;case 2:return n.l=0,n.i=null,console.warn('IconChecker: Skipping check for icon "'+d+'" as valid names could not be loaded.'),n.return();case 3:(p=k.includes(d))?a.classList.contains("js-replaced-missing-icon")&&a.classList.remove("js-replaced-missing-icon"):d==="radio_button_unchecked"&&a.classList.contains("js-replaced-missing-icon")||(a.textContent="radio_button_unchecked",a.classList.add("js-replaced-missing-icon")),n.h=0}})))}
+function g(a){a=a===void 0?document.body:a;a.querySelectorAll(l).forEach(function(d){c(d)})}function h(){b().catch(function(){});document.fonts.ready.then(function(){requestAnimationFrame(function(){g(document.body);(new MutationObserver(function(a){var d=new Set;a=t(a);for(var e=a.next();!e.done;e=a.next())if(e=e.value,e.type==="childList")e.addedNodes.forEach(function(p){p.nodeType===Node.ELEMENT_NODE&&(p.matches(l)&&d.add(p),p.querySelectorAll(l).forEach(function(n){d.add(n)}))});else if(e.type===
+"attributes"&&e.attributeName==="class"){var k=e.target;e.target.nodeType===Node.ELEMENT_NODE&&k.matches(l)&&d.add(k)}else e.type==="characterData"&&e.target.parentNode&&(e=e.target.parentNode,e.nodeType===Node.ELEMENT_NODE&&e.matches(l)&&d.add(e));d.size>0&&setTimeout(function(){d.forEach(function(p){c(p)})},500)})).observe(document.body,{childList:!0,subtree:!0,attributes:!0,attributeFilter:["class"],characterData:!0})})}).catch(function(a){console.error("IconChecker: Font loading error. Scanning icons anyway.",
+a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons","material-symbols-outlined","material-symbols-rounded","material-symbols-sharp"].map(function(a){return"."+a}).join(","),m=null,f=null;document.readyState==="loading"?document.addEventListener("DOMContentLoaded",function(){h()}):h()})();}).call(this);
+
+</script>
+
+
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>UniLearn: Deriválás &amp; Architektúrák</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        slate: { 850: '#1e293b', 900: '#0f172a' },
+                        red: { 950: '#450a0a' }
+                    },
+                    animation: {
+                        'bounce-short': 'bounce 0.5s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+<style>
+        body { font-family: 'Roboto', sans-serif; transition: background-color 0.3s, color 0.3s; }
+        .math-font { font-family: 'Lora', serif; font-style: italic; }
+        
+        .fraction { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 0.2rem; font-size: 0.9em; }
+        .numerator { border-bottom: 1px solid currentColor; padding: 0 2px; width: 100%; text-align: center; }
+        .denominator { padding: 0 2px; width: 100%; text-align: center; }
+        
+        .fade-in { animation: fadeIn 0.3s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .scale-in { animation: scaleIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes scaleIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+
+        /* Keyboard Styles */
+        .key-btn { touch-action: manipulation; transition: all 0.1s; user-select: none; display: flex; align-items: center; justify-content: center; }
+        .key-btn:active { transform: scale(0.92); }
+        .keyboard-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.3rem; }
+        @media (max-width: 640px) {
+            .keyboard-grid { grid-template-columns: repeat(5, 1fr); gap: 0.25rem; }
+            .key-btn { padding: 0.5rem 0.1rem; font-size: 0.9rem; }
+        }
+        
+        /* Checkbox Custom Style */
+        .checkbox-wrapper { display: flex; align-items: center; justify-content: center; margin-right: 0.75em; flex-shrink: 0; }
+        .custom-checkbox { width: 1.25em; height: 1.25em; border: 2px solid currentColor; border-radius: 0.25em; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+        .selected .custom-checkbox { background-color: currentColor; }
+        .selected .custom-checkbox::after { content: '✓'; color: white; font-weight: bold; font-size: 0.8em; }
+
+        /* Slider styling */
+        input[type=range] { -webkit-appearance: none; background: transparent; }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none; height: 20px; width: 20px; border-radius: 50%; cursor: pointer; margin-top: -8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; border-radius: 2px; }
+        
+        .slider-blue::-webkit-slider-thumb { background: #2563eb; }
+        .slider-blue::-webkit-slider-runnable-track { background: #bfdbfe; }
+        .slider-red::-webkit-slider-thumb { background: #dc2626; }
+        .slider-red::-webkit-slider-runnable-track { background: #fecaca; }
+        
+        .dark .slider-blue::-webkit-slider-thumb { background: #60a5fa; }
+        .dark .slider-blue::-webkit-slider-runnable-track { background: #1e3a8a; }
+        .dark .slider-red::-webkit-slider-thumb { background: #f87171; }
+        .dark .slider-red::-webkit-slider-runnable-track { background: #7f1d1d; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width: 640px){.container{max-width:640px}}@media (min-width: 768px){.container{max-width:768px}}@media (min-width: 1024px){.container{max-width:1024px}}@media (min-width: 1280px){.container{max-width:1280px}}@media (min-width: 1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-right-4{right:-1rem}.-top-4{top:-1rem}.bottom-2{bottom:0.5rem}.left-1\/2{left:50%}.left-4{left:1rem}.right-2{right:0.5rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-2{top:0.5rem}.top-4{top:1rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.z-\[60\]{z-index:60}.col-span-1{grid-column:span 1 / span 1}.col-span-2{grid-column:span 2 / span 2}.m-4{margin:1rem}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.mr-1{margin-right:0.25rem}.mr-2{margin-right:0.5rem}.mr-4{margin-right:1rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2{height:0.5rem}.h-40{height:10rem}.h-8{height:2rem}.h-full{height:100%}.max-h-\[90vh\]{max-height:90vh}.min-h-\[200px\]{min-height:200px}.min-h-\[3rem\]{min-height:3rem}.min-h-\[64px\]{min-height:64px}.min-h-screen{min-height:100vh}.w-0{width:0px}.w-16{width:4rem}.w-40{width:10rem}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-5xl{max-width:64rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.flex-grow{flex-grow:1}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-r-2{border-right-width:2px}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-300{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900\/90{background-color:rgb(17 24 39 / 0.9)}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-red-100{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/50{background-color:rgb(255 255 255 / 0.5)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-yellow-100{--tw-bg-opacity:1;background-color:rgb(254 249 195 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-500\/10{--tw-gradient-from:rgb(59 130 246 / 0.1) var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-500\/10{--tw-gradient-from:rgb(239 68 68 / 0.1) var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-indigo-500\/10{--tw-gradient-to:rgb(99 102 241 / 0.1) var(--tw-gradient-to-position)}.to-orange-500\/10{--tw-gradient-to:rgb(249 115 22 / 0.1) var(--tw-gradient-to-position)}.to-red-600{--tw-gradient-to:#dc2626 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-32{padding-bottom:8rem}.text-left{text-align:left}.text-center{text-align:center}.align-middle{vertical-align:middle}.align-bottom{vertical-align:bottom}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-500{--tw-text-opacity:1;color:rgb(234 179 8 / var(--tw-text-opacity, 1))}.text-yellow-600{--tw-text-opacity:1;color:rgb(202 138 4 / var(--tw-text-opacity, 1))}.text-yellow-700{--tw-text-opacity:1;color:rgb(161 98 7 / var(--tw-text-opacity, 1))}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.focus-within\:border-blue-500:focus-within{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.hover\:-translate-y-2:hover{--tw-translate-y:-0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-blue-400:hover{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity, 1))}.hover\:border-blue-500:hover{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.hover\:border-purple-500:hover{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-300:hover{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-400:hover{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-gray-800:hover{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:shadow-blue-500\/20:hover{--tw-shadow-color:rgb(59 130 246 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.hover\:shadow-red-500\/20:hover{--tw-shadow-color:rgb(239 68 68 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.disabled\:opacity-50:disabled{opacity:0.5}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}.dark\:block:is(.dark *){display:block}.dark\:hidden:is(.dark *){display:none}.dark\:border-slate-600:is(.dark *){--tw-border-opacity:1;border-color:rgb(71 85 105 / var(--tw-border-opacity, 1))}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.dark\:bg-blue-900\/20:is(.dark *){background-color:rgb(30 58 138 / 0.2)}.dark\:bg-blue-900\/30:is(.dark *){background-color:rgb(30 58 138 / 0.3)}.dark\:bg-purple-900\/20:is(.dark *){background-color:rgb(88 28 135 / 0.2)}.dark\:bg-red-900\/30:is(.dark *){background-color:rgb(127 29 29 / 0.3)}.dark\:bg-red-900\/40:is(.dark *){background-color:rgb(127 29 29 / 0.4)}.dark\:bg-slate-500:is(.dark *){--tw-bg-opacity:1;background-color:rgb(100 116 139 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(71 85 105 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-600\/50:is(.dark *){background-color:rgb(71 85 105 / 0.5)}.dark\:bg-slate-700:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-700\/50:is(.dark *){background-color:rgb(51 65 85 / 0.5)}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-800\/50:is(.dark *){background-color:rgb(30 41 59 / 0.5)}.dark\:bg-slate-800\/95:is(.dark *){background-color:rgb(30 41 59 / 0.95)}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.dark\:bg-white:is(.dark *){--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.dark\:bg-yellow-900\/40:is(.dark *){background-color:rgb(113 63 18 / 0.4)}.dark\:text-blue-300:is(.dark *){--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.dark\:text-blue-400:is(.dark *){--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.dark\:text-gray-100:is(.dark *){--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.dark\:text-gray-200:is(.dark *){--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.dark\:text-gray-300:is(.dark *){--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.dark\:text-gray-400:is(.dark *){--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.dark\:text-gray-900:is(.dark *){--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.dark\:text-purple-400:is(.dark *){--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.dark\:text-red-400:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:text-yellow-400:is(.dark *){--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.dark\:hover\:bg-slate-600:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(71 85 105 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-slate-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.dark\:hover\:text-white:hover:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.group:hover .dark\:group-hover\:text-blue-400:is(.dark *){--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.group:hover .dark\:group-hover\:text-red-400:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}@media (min-width: 768px){.md\:block{display:block}.md\:inline{display:inline}.md\:w-48{width:12rem}.md\:w-auto{width:auto}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.md\:px-6{padding-left:1.5rem;padding-right:1.5rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-6xl{font-size:3.75rem;line-height:1}.md\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 1024px){.lg\:w-64{width:16rem}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="bg-gray-50 text-gray-900 dark:bg-slate-900 dark:text-gray-100 min-h-screen flex flex-col transition-colors duration-300">
+<!-- Navbar -->
+<nav class="sticky top-0 z-40 bg-white/95 dark:bg-slate-800/95 backdrop-blur shadow-sm border-b border-gray-200 dark:border-slate-700 transition-colors duration-500" id="navbar">
+<div class="container mx-auto px-4 h-16 flex justify-between items-center">
+<div class="flex items-center space-x-2" onclick="goHome()" style="cursor: pointer;">
+<div class="bg-gray-700 p-2 rounded-lg transition-colors duration-500" id="logo-bg">
+<span class="material-symbols-outlined text-white text-xl">school</span>
+</div>
+<span class="text-xl font-bold tracking-tight hidden md:block">Uni<span class="text-blue-600 transition-colors duration-500" id="logo-text">Learn</span></span>
+</div>
+<div class="flex items-center space-x-2 md:space-x-3">
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition" onclick="downloadPage()" title="Oldal mentése">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">open_in_new</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition" onclick="toggleFullScreen()" title="Teljes képernyő">
+<span class="material-symbols-outlined text-gray-600 dark:text-gray-300">fullscreen</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition" id="theme-toggle" title="Sötét/Világos mód">
+<span class="material-symbols-outlined dark:hidden text-yellow-600">light_mode</span>
+<span class="material-symbols-outlined hidden dark:block text-blue-400">dark_mode</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow container mx-auto px-4 py-6 max-w-5xl relative">
+<!-- 1. HOME SCREEN (MAIN MENU) -->
+<div class="fade-in space-y-8" id="home-screen">
+<div class="text-center py-8">
+<h1 class="text-4xl md:text-6xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-red-600">Válassz Témakört</h1>
+<p class="text-gray-600 dark:text-gray-400 text-xl">Matematikai analízis vagy Számítógép architektúrák?</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<!-- Deriválás Card -->
+<div class="group cursor-pointer relative overflow-hidden rounded-3xl bg-white dark:bg-slate-800 shadow-2xl hover:shadow-blue-500/20 transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-slate-700" onclick="showMathMenu()">
+<div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="p-8 relative z-10">
+<div class="w-16 h-16 bg-blue-100 dark:bg-blue-900/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400 text-4xl">function</span>
+</div>
+<h2 class="text-3xl font-bold mb-3 text-gray-800 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">Deriválás</h2>
+<p class="text-gray-500 dark:text-gray-400 mb-6">Alap azonosságok és összetett szabályok gyakorlása.</p>
+</div>
+</div>
+<!-- Architektúra Card -->
+<div class="group cursor-pointer relative overflow-hidden rounded-3xl bg-white dark:bg-slate-800 shadow-2xl hover:shadow-red-500/20 transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 dark:border-slate-700" onclick="showArchMenu()">
+<div class="absolute inset-0 bg-gradient-to-br from-red-500/10 to-orange-500/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="p-8 relative z-10">
+<div class="w-16 h-16 bg-red-100 dark:bg-red-900/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-red-600 dark:text-red-400 text-4xl">memory</span>
+</div>
+<h2 class="text-3xl font-bold mb-3 text-gray-800 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors">Architektúrák</h2>
+<p class="text-gray-500 dark:text-gray-400 mb-6">Hardver ismeretek, logikai kapuk, CPU működés, memóriák.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- 2. MATH MENU SCREEN -->
+<div class="hidden fade-in space-y-8" id="math-menu-screen">
+<div class="flex items-center mb-6 justify-between">
+<div class="flex items-center">
+<button class="mr-4 p-2 rounded-full hover:bg-gray-200 dark:hover:bg-slate-700 transition" onclick="goHome()">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-2xl font-bold">Deriválás Beállítások</h2>
+</div>
+<button class="bg-gray-200 dark:bg-slate-700 hover:bg-gray-300 text-gray-700 dark:text-gray-200 py-2 px-4 rounded-lg font-medium flex items-center transition" onclick="showMathCheatSheet()">
+<span class="material-symbols-outlined mr-2">menu_book</span> Képletek
+        </button>
+</div>
+<div class="bg-white/50 dark:bg-slate-800/50 backdrop-blur rounded-2xl p-8 border border-gray-200 dark:border-slate-700">
+<!-- Slider -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-2">
+<label class="font-bold text-gray-700 dark:text-gray-300">Kérdések száma:</label>
+<span class="font-bold text-2xl text-blue-600 dark:text-blue-400" id="math-count-display">20</span>
+</div>
+<input class="slider-blue w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-slate-700" id="math-slider" max="50" min="10" oninput="document.getElementById('math-count-display').innerText = this.value" step="1" type="range" value="20">
+</div>
+<!-- Mode -->
+<h3 class="text-sm font-bold uppercase tracking-wider mb-4 text-blue-600 dark:text-blue-400">Válasz Mód</h3>
+<div class="flex space-x-4 mb-8">
+<button class="flex-1 py-3 px-4 rounded-xl border-2 border-blue-500 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 font-bold transition" id="math-mode-choice-btn" onclick="setMathInputMode('choice')">4 Opciós Teszt</button>
+<button class="flex-1 py-3 px-4 rounded-xl border-2 border-gray-200 dark:border-slate-600 text-gray-600 dark:text-gray-400 font-medium transition hover:border-blue-400" id="math-mode-manual-btn" onclick="setMathInputMode('manual')">Kézi Beírás</button>
+</div>
+<!-- Topic Buttons -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="p-6 rounded-xl bg-white dark:bg-slate-800 border-2 border-transparent hover:border-blue-500 shadow-lg text-left transition" onclick="startMathQuiz('identities')">
+<div class="font-bold text-lg mb-1 text-blue-700 dark:text-blue-400">Alap Azonosságok</div>
+<div class="text-sm text-gray-500">25 alapfüggvény</div>
+</button>
+<button class="p-6 rounded-xl bg-white dark:bg-slate-800 border-2 border-transparent hover:border-purple-500 shadow-lg text-left transition" onclick="startMathQuiz('practice')">
+<div class="font-bold text-lg mb-1 text-purple-700 dark:text-purple-400">Gyakorló Feladatok</div>
+<div class="text-sm text-gray-500">Összetett feladatok</div>
+</button>
+</div>
+</div>
+</div>
+<!-- 3. ARCH MENU SCREEN -->
+<div class="hidden fade-in space-y-8" id="arch-menu-screen">
+<div class="flex items-center mb-6 justify-between">
+<div class="flex items-center">
+<button class="mr-4 p-2 rounded-full hover:bg-gray-200 dark:hover:bg-slate-700 transition" onclick="goHome()">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-2xl font-bold text-red-700 dark:text-red-400">Architektúra Beállítások</h2>
+</div>
+<button class="bg-gray-200 dark:bg-slate-700 hover:bg-gray-300 text-gray-700 dark:text-gray-200 py-2 px-4 rounded-lg font-medium flex items-center transition" onclick="showArchCheatSheet()">
+<span class="material-symbols-outlined mr-2">list_alt</span> Összes Kérdés
+        </button>
+</div>
+<div class="bg-white/50 dark:bg-slate-800/50 backdrop-blur rounded-2xl p-8 border border-gray-200 dark:border-slate-700">
+<!-- Slider -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-2">
+<label class="font-bold text-gray-700 dark:text-gray-300">Kérdések száma:</label>
+<span class="font-bold text-2xl text-red-600 dark:text-red-400" id="arch-count-display">20</span>
+</div>
+<input class="slider-red w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer dark:bg-slate-700" id="arch-slider" max="82" min="5" oninput="document.getElementById('arch-count-display').innerText = this.value" step="1" type="range" value="20">
+<div class="flex justify-between text-xs text-gray-400 mt-2">
+<span>5</span>
+<span>82</span>
+</div>
+</div>
+<button class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-xl shadow-lg transition transform hover:scale-105 flex items-center justify-center text-xl" onclick="startArchQuiz()">
+                Indítás <span class="material-symbols-outlined ml-2">play_arrow</span>
+</button>
+</div>
+</div>
+<!-- 4. QUIZ SCREEN -->
+<div class="hidden fade-in pb-32" id="quiz-screen">
+<!-- Progress Header -->
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
+<div class="flex items-center w-full md:w-auto">
+<button class="text-gray-500 hover:text-gray-800 dark:hover:text-white mr-4 p-2 rounded-full hover:bg-gray-100 dark:hover:bg-slate-700 transition" onclick="goHome()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="flex-grow">
+<div class="flex justify-between text-xs font-semibold uppercase tracking-wide text-gray-500 mb-1">
+<span id="quiz-subject-title">Tárgy</span>
+<span id="question-counter">1/20</span>
+</div>
+<div class="h-2 bg-gray-200 dark:bg-slate-700 rounded-full overflow-hidden w-full md:w-48 lg:w-64">
+<div class="h-full transition-all duration-300 w-0" id="progress-bar"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-end">
+<div class="flex items-center bg-white dark:bg-slate-800 border border-gray-200 dark:border-slate-700 px-4 py-2 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-yellow-500 mr-2">stars</span>
+<span class="font-bold text-xl" id="score-display">0</span>
+</div>
+</div>
+</div>
+<!-- Question Card -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-gray-100 dark:border-slate-700 overflow-hidden mb-6 min-h-[200px] flex flex-col justify-center items-center p-6 text-center relative transition-colors duration-300" id="question-card">
+<p class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-2" id="question-instruction">Kérdés:</p>
+<div class="text-2xl md:text-3xl font-bold text-gray-800 dark:text-gray-100 math-font my-2" id="question-content">
+<!-- Content injected here -->
+</div>
+<div class="text-lg font-serif italic mt-4 hidden" id="math-hint-text">f'(x) = ?</div>
+<div class="text-sm text-red-500 font-bold mt-4 hidden animate-pulse" id="multi-select-hint">
+<span class="material-symbols-outlined align-bottom text-base mr-1">checklist</span> Több válasz is lehetséges!
+            </div>
+<!-- Help Button -->
+<button class="absolute top-4 right-4 text-blue-400 hover:text-blue-600 bg-blue-50 dark:bg-slate-700 dark:text-blue-300 p-2 rounded-full transition shadow-sm flex items-center justify-center hidden" id="btn-help" onclick="showHelpImmediate()" title="Megoldás/Segítség">
+<span class="material-symbols-outlined">lightbulb</span>
+</button>
+</div>
+<!-- OPTIONS AREA -->
+<div class="w-full max-w-4xl mx-auto">
+<!-- A) 4-Option Grid (Math) -->
+<div class="hidden grid-cols-1 md:grid-cols-2 gap-4" id="options-grid-math"></div>
+<!-- B) 6-Option Grid (Arch - Multi Select) -->
+<div class="hidden grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" id="options-grid-arch"></div>
+<!-- C) Manual Input (Math) -->
+<div class="hidden w-full" id="manual-input-area">
+<div class="relative w-full mb-4 group">
+<div class="w-full min-h-[64px] bg-white dark:bg-slate-900 border-2 border-gray-300 dark:border-slate-600 rounded-xl flex items-center px-4 text-2xl math-font overflow-x-auto whitespace-nowrap shadow-inner text-gray-800 dark:text-gray-100 focus-within:border-blue-500 transition-colors" id="math-input-wrapper">
+<span class="animate-pulse border-r-2 border-blue-500 h-8 mr-1 inline-block align-middle"></span>
+<span class="inline-block align-middle" id="manual-display-text"></span>
+<span class="text-gray-400 text-lg absolute left-4 pointer-events-none select-none" id="placeholder-text">Írd be az eredményt...</span>
+</div>
+<button class="absolute right-2 top-2 bottom-2 bg-blue-600 hover:bg-blue-700 text-white px-4 md:px-6 rounded-lg font-bold shadow-md transition transform active:scale-95 flex items-center z-10" onclick="checkManualAnswer()">
+<span class="hidden md:inline mr-1">ELLENŐRZÉS</span>
+<span class="material-symbols-outlined">check</span>
+</button>
+</div>
+<!-- Virtual Keyboard -->
+<div class="bg-gray-100 dark:bg-slate-700/50 rounded-xl p-2 shadow-inner border border-gray-200 dark:border-slate-600">
+<div class="keyboard-grid">
+<!-- Standard Keys -->
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('7')">7</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('8')">8</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('9')">9</button>
+<button class="key-btn bg-blue-50 dark:bg-slate-500 rounded shadow p-3 font-serif italic font-bold text-blue-700 dark:text-blue-300" onclick="typeKey('x')">x</button>
+<button class="key-btn bg-blue-50 dark:bg-slate-500 rounded shadow p-3 font-serif italic" onclick="typeKey('n')">n</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('/')">/</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('4')">4</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('5')">5</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('6')">6</button>
+<button class="key-btn bg-blue-50 dark:bg-slate-500 rounded shadow p-3 font-serif italic" onclick="typeKey('a')">a</button>
+<button class="key-btn bg-blue-50 dark:bg-slate-500 rounded shadow p-3 font-serif italic" onclick="typeKey('c')">c</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('*')">·</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('1')">1</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('2')">2</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('3')">3</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('^')">□<sup>n</sup></button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('sqrt(')">√</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('-')">-</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-semibold" onclick="typeKey('0')">0</button>
+<button class="key-btn bg-white dark:bg-slate-600 rounded shadow p-3 font-bold" onclick="typeKey('.')">.</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('(')">(</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey(')')">)</button>
+<button class="key-btn bg-blue-50 dark:bg-slate-500 rounded shadow p-3 font-serif italic" onclick="typeKey('e')">e</button>
+<button class="key-btn bg-gray-200 dark:bg-slate-800 rounded shadow p-3" onclick="typeKey('+')">+</button>
+<!-- Toggle Row for Hyperbolic -->
+<button class="key-btn col-span-1 bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-400 font-bold rounded shadow p-2 text-xs md:text-sm" id="hyp-toggle-btn" onclick="toggleHypMode()">HYP</button>
+<!-- Dynamic Function Keys -->
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" id="btn-sin" onclick="typeFunctionKey('sin')">sin</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" id="btn-cos" onclick="typeFunctionKey('cos')">cos</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" id="btn-tan" onclick="typeFunctionKey('tan')">tan</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" id="btn-cot" onclick="typeFunctionKey('cot')">cot</button>
+<button class="key-btn bg-red-100 dark:bg-red-900/40 text-red-600 dark:text-red-400 rounded shadow p-3" onclick="backspace()">
+<span class="material-symbols-outlined text-sm">backspace</span>
+</button>
+<!-- Extra Functions -->
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" onclick="typeKey('ln')">ln</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" onclick="typeKey('log')">log</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium" onclick="typeKey('arc')">arc</button>
+<button class="key-btn bg-indigo-50 dark:bg-slate-600/50 rounded shadow p-2 text-xs md:text-sm font-medium italic" onclick="typeKey('pi')">π</button>
+<button class="key-btn col-span-2 bg-gray-300 dark:bg-slate-500 rounded shadow p-2 text-xs font-bold uppercase" onclick="clearInput()">Törlés</button>
+</div>
+</div>
+</div>
+<!-- D) Footer Action Area (Arch/Nav) -->
+<div class="hidden w-full mt-6 flex justify-between gap-4" id="arch-submit-area">
+<button class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-800 dark:bg-slate-700 dark:hover:bg-slate-600 dark:text-gray-200 font-bold py-4 rounded-xl shadow transition flex items-center justify-center text-lg disabled:opacity-50" id="btn-back" onclick="goBack()">
+<span class="material-symbols-outlined mr-2">arrow_back</span> Vissza
+            </button>
+<!-- This button will dynamically toggle between 'Check' and 'Next' -->
+<button class="flex-1 bg-red-600 hover:bg-red-700 text-white font-bold py-4 rounded-xl shadow-lg transition transform active:scale-95 flex items-center justify-center text-xl" id="btn-arch-action" onclick="checkArchAnswer()">
+                Ellenőrzés <span class="material-symbols-outlined ml-2">check_circle</span>
+</button>
+</div>
+<!-- E) Review Mode Navigation (Shows when user clicks 'See Answers') -->
+<div class="hidden w-full mt-6 text-center" id="review-nav">
+<button class="bg-gray-800 hover:bg-black text-white dark:bg-white dark:text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105 flex items-center justify-center mx-auto" onclick="nextQuestion()">
+                KÖVETKEZŐ KÉRDÉS <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CENTRAL FEEDBACK MODAL (Overlay) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden" id="feedback-modal">
+<div class="bg-white dark:bg-slate-800 rounded-3xl p-8 shadow-2xl max-w-sm w-full mx-4 text-center scale-in border-4" id="feedback-card">
+<!-- Icon -->
+<div class="mb-4">
+<span class="material-symbols-outlined text-6xl" id="feedback-icon">check_circle</span>
+</div>
+<!-- Title -->
+<h2 class="text-3xl font-bold mb-2" id="feedback-title">Helyes!</h2>
+<!-- Solution Text -->
+<div class="text-gray-500 dark:text-gray-400 mb-6 text-lg min-h-[3rem] flex items-center justify-center" id="feedback-message">
+                Szép munka!
+            </div>
+<!-- Actions Stack -->
+<div class="flex flex-col space-y-3">
+<button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition transform hover:scale-105 flex items-center justify-center text-xl" id="feedback-next-btn" onclick="handleFeedbackNext()">
+                    Tovább <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</button>
+<button class="hidden w-full bg-gray-200 hover:bg-gray-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-gray-700 dark:text-gray-200 font-bold py-3 px-6 rounded-xl transition flex items-center justify-center" id="feedback-review-btn" onclick="handleFeedbackReview()">
+<span class="material-symbols-outlined mr-2">visibility</span> Megoldás a táblán
+                </button>
+</div>
+</div>
+</div>
+<!-- CHEAT SHEET MODAL -->
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm hidden" id="cheat-sheet-modal">
+<div class="bg-white dark:bg-slate-800 rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] flex flex-col overflow-hidden m-4 animate-fade-in">
+<div class="p-4 border-b border-gray-200 dark:border-slate-700 flex justify-between items-center bg-gray-50 dark:bg-slate-900">
+<h2 class="text-xl font-bold text-gray-800 dark:text-white" id="cheat-sheet-title">Cím</h2>
+<button class="text-gray-500 hover:text-red-500 transition p-2" onclick="closeCheatSheet()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 overflow-y-auto" id="cheat-sheet-content">
+<!-- Dynamic Content -->
+</div>
+</div>
+</div>
+<!-- RESULT SCREEN -->
+<div class="hidden fade-in text-center py-8" id="result-screen">
+<div class="bg-white dark:bg-slate-800 rounded-3xl p-8 shadow-2xl max-w-lg mx-auto border border-gray-100 dark:border-slate-700">
+<div class="relative inline-block mb-6">
+<img class="w-40 h-40 mx-auto rounded-full object-cover border-4 border-white dark:border-slate-700 shadow-lg" id="result-img" src="">
+<div class="absolute -top-4 -right-4 text-5xl animate-bounce" id="result-emoji">🎉</div>
+</div>
+<h2 class="text-3xl font-bold mb-2 text-gray-900 dark:text-white" id="result-title">Gratulálok!</h2>
+<p class="text-gray-500 dark:text-gray-400 mb-8 text-lg" id="result-msg">Végeztél a teszttel.</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-2xl">
+<div class="text-blue-600 dark:text-blue-400 font-bold text-3xl" id="final-score">0</div>
+<div class="text-xs text-gray-500 uppercase font-bold tracking-wide">Pontszám</div>
+</div>
+<div class="bg-purple-50 dark:bg-purple-900/20 p-4 rounded-2xl">
+<div class="text-purple-600 dark:text-purple-400 font-bold text-3xl" id="final-percent">0%</div>
+<div class="text-xs text-gray-500 uppercase font-bold tracking-wide">Százalék</div>
+</div>
+</div>
+<div class="space-y-3">
+<button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-6 rounded-xl transition flex justify-center items-center shadow-lg" onclick="goHome()">
+<span class="material-symbols-outlined mr-2">home</span> Főmenü
+                </button>
+</div>
+</div>
+</div>
+<!-- Toast -->
+<div class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gray-900/90 text-white px-6 py-4 rounded-2xl shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none z-[60] text-center max-w-sm" id="toast">
+<div class="font-bold text-lg mb-1" id="toast-title">Súgó</div>
+<div id="toast-msg">Üzenet</div>
+</div>
+</main>
+<script>
+    // --- HELPERS ---
+    const frac = (n, d) => `<div class='fraction'><span class='numerator'>${n}</span><span class='denominator'>${d}</span></div>`;
+    const sup = (t) => `<sup>${t}</sup>`;
+    
+    // --- FISHER-YATES SHUFFLE (Unbiased) ---
+    function shuffleArray(array) {
+        for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+        return array;
+    }
+
+    // --- DATABASE 1: CALCULUS ---
+    const mathIdentities = [
+        { q: "c", a: "0", manual: ["0"], rule: "(c)' = 0", distractors: ["1", "c", "x"] },
+        { q: "x", a: "1", manual: ["1"], rule: "(x)' = 1", distractors: ["0", "x", "2x"] },
+        { q: "x<sup>n</sup>", a: `n x${sup('n-1')}`, manual: ["nx^(n-1)"], rule: "(x^n)' = n·x^(n-1)", distractors: [`x${sup('n-1')}`, `n x${sup('n')}`, `x${sup('n+1')}`] },
+        { q: "e<sup>x</sup>", a: `e${sup('x')}`, manual: ["e^x"], rule: "(e^x)' = e^x", distractors: [`x e${sup('x-1')}`, `e${sup('x-1')}`, "1"] },
+        { q: "a<sup>x</sup>", a: `a${sup('x')} ln(a)`, manual: ["a^xln(a)"], rule: "(a^x)' = a^x·ln(a)", distractors: [`a${sup('x')}`, frac(`a${sup('x')}`, "ln(a)"), `x a${sup('x-1')}`] },
+        { q: "ln(x)", a: frac(1, "x"), manual: ["1/x"], rule: "(ln x)' = 1/x", distractors: [`e${sup('x')}`, frac(1, `x${sup('2')}`), "ln(x)"] },
+        { q: "log<sub>a</sub>(x)", a: frac(1, "x ln(a)"), manual: ["1/(xln(a))"], rule: "(log_a x)' = 1/(x·ln a)", distractors: [frac(1, "x"), frac("ln(a)", "x"), `x ln(a)`] },
+        { q: "sin(x)", a: "cos(x)", manual: ["cos(x)"], rule: "(sin x)' = cos x", distractors: ["-cos(x)", "sin(x)", "-sin(x)"] },
+        { q: "cos(x)", a: "-sin(x)", manual: ["-sin(x)"], rule: "(cos x)' = -sin x", distractors: ["sin(x)", "cos(x)", "-cos(x)"] },
+        { q: "tan(x)", a: frac(1, "cos<sup>2</sup>(x)"), manual: ["1/cos^2(x)"], rule: "(tan x)' = 1/cos^2(x)", distractors: [frac(1, "sin<sup>2</sup>(x)"), "cot(x)", frac(1, "cos(x)")] },
+        { q: "cot(x)", a: `-${frac(1, "sin<sup>2</sup>(x)")}`, manual: ["-1/sin^2(x)"], rule: "(cot x)' = -1/sin^2(x)", distractors: [frac(1, "sin<sup>2</sup>(x)"), `-${frac(1, "cos<sup>2</sup>(x)")}`, "tan(x)"] },
+        { q: "arcsin(x)", a: frac(1, "√(1-x<sup>2</sup>)"), manual: ["1/sqrt(1-x^2)"], rule: "(arcsin x)' = 1/√(1-x^2)", distractors: [`-${frac(1, "√(1-x<sup>2</sup>)")}`, frac(1, "1-x<sup>2</sup>"), frac(1, "√(1+x<sup>2</sup>)")] },
+        { q: "arccos(x)", a: `-${frac(1, "√(1-x<sup>2</sup>)")}`, manual: ["-1/sqrt(1-x^2)"], rule: "(arccos x)' = -1/√(1-x^2)", distractors: [frac(1, "√(1-x<sup>2</sup>)"), `-${frac(1, "1-x<sup>2</sup>")}`, `-${frac(1, "√(1+x<sup>2</sup>)")}`] },
+        { q: "arctan(x)", a: frac(1, "1+x<sup>2</sup>"), manual: ["1/(1+x^2)"], rule: "(arctan x)' = 1/(1+x^2)", distractors: [frac(1, "√(1-x<sup>2</sup>)"), frac(1, "1-x<sup>2</sup>"), `-${frac(1, "1+x<sup>2</sup>")}`] },
+        { q: "arccot(x)", a: `-${frac(1, "1+x<sup>2</sup>")}`, manual: ["-1/(1+x^2)"], rule: "(arccot x)' = -1/(1+x^2)", distractors: [frac(1, "1+x<sup>2</sup>"), `-${frac(1, "1-x<sup>2</sup>")}`, `-${frac(1, "√(1-x<sup>2</sup>)")}`] },
+        { q: "sinh(x)", a: "cosh(x)", manual: ["cosh(x)"], rule: "(sinh x)' = cosh x", distractors: ["-cosh(x)", "sinh(x)", "-sinh(x)"] },
+        { q: "cosh(x)", a: "sinh(x)", manual: ["sinh(x)"], rule: "(cosh x)' = sinh x", distractors: ["-sinh(x)", "cosh(x)", "-cosh(x)"] },
+        { q: "tanh(x)", a: frac(1, "cosh<sup>2</sup>(x)"), manual: ["1/cosh^2(x)"], rule: "(tanh x)' = 1/cosh^2(x)", distractors: [frac(1, "sinh<sup>2</sup>(x)"), `-${frac(1, "cosh<sup>2</sup>(x)")}`, "coth(x)"] },
+        { q: "coth(x)", a: `-${frac(1, "sinh<sup>2</sup>(x)")}`, manual: ["-1/sinh^2(x)"], rule: "(coth x)' = -1/sinh^2(x)", distractors: [frac(1, "sinh<sup>2</sup>(x)"), `-${frac(1, "cosh<sup>2</sup>(x)")}`, "-tanh(x)"] },
+        
+        // Added Inverse Hyperbolic Functions with correct rendering:
+        { q: "arcsh(x)", a: frac(1, "√(x" + sup(2) + "+1)"), manual: ["1/sqrt(x^2+1)", "1/sqrt(1+x^2)"], rule: "(arcsh x)' = 1/√(x^2+1)", distractors: [frac(1, "√(x" + sup(2) + "-1)"), frac(1, "1+x" + sup(2)), `-${frac(1, "√(x" + sup(2) + "+1)")}`] },
+        { q: "arch(x)", a: frac(1, "√(x" + sup(2) + "-1)"), manual: ["1/sqrt(x^2-1)"], rule: "(arch x)' = 1/√(x^2-1)", distractors: [frac(1, "√(x" + sup(2) + "+1)"), frac(1, "1-x" + sup(2)), `-${frac(1, "√(x" + sup(2) + "-1)")}`] },
+        { q: "arth(x)", a: frac(1, "1-x" + sup(2)), manual: ["1/(1-x^2)"], rule: "(arth x)' = 1/(1-x^2)", distractors: [frac(1, "1+x" + sup(2)), frac(1, "x" + sup(2) + "-1"), `-${frac(1, "1-x" + sup(2))}`] },
+        { q: "arcth(x)", a: frac(1, "1-x" + sup(2)), manual: ["1/(1-x^2)"], rule: "(arcth x)' = 1/(1-x^2)", distractors: [frac(1, "1+x" + sup(2)), frac(1, "x" + sup(2) + "-1"), `-${frac(1, "1-x" + sup(2))}`] },
+
+        { q: "√x", a: frac(1, "2√x"), manual: ["1/(2sqrt(x))"], rule: "(√x)' = 1/(2√x)", distractors: [frac(1, "√x"), "2√x", frac(1, "2x")] },
+        { q: frac(1, "x"), a: `-${frac(1, "x<sup>2</sup>")}`, manual: ["-1/x^2"], rule: "(1/x)' = -1/x^2", distractors: [frac(1, "x<sup>2</sup>"), "ln(x)", `-${frac(1, "x")}`] }
+    ];
+
+    const mathPractice = [
+        { q: "2x<sup>3</sup>", a: "6x<sup>2</sup>", manual: ["6x^2"], rule: "Hatvány: n·x^(n-1)", distractors: ["2x^2", "6x", "x^2", "6x^3"] },
+        { q: "sin(2x)", a: "2cos(2x)", manual: ["2cos(2x)"], rule: "Láncszabály", distractors: ["cos(2x)", "-2cos(2x)", "2sin(2x)", "cos(x)"] },
+        { q: "x · sin(x)", a: "sin(x) + x cos(x)", manual: ["sin(x)+xcos(x)"], rule: "Szorzat szabály", distractors: ["cos(x)", "sin(x)-xcos(x)", "xcos(x)", "1+cos(x)"] },
+        { q: frac("sin(x)", "x"), a: frac("x cos(x) - sin(x)", "x<sup>2</sup>"), manual: ["(xcos(x)-sin(x))/x^2"], rule: "Hányados szabály", distractors: ["cos(x)", frac("cos(x)", "1"), "x sin(x)", "0"] }
+    ];
+
+    // --- DATABASE 2: ARCHITECTURE (Corrected and Verified List) ---
+    const archQuestionsPool = [
+        { q: "1. CPU főbb részei", opts: ["Vezérlőegység, ALU, Regiszterkészlet, Sínkezelő, Címgeneráló, Sínvezérlő", "Monitor, Billentyűzet, Egér", "Merevlemez, SSD, Pendrive", "RAM, ROM, Cache, Flash", "Hálózati kártya, Modem", "Grafikus kártya"], correct: [0] },
+        { q: "2. A CPU-n belül mi a szerepe az „ALU”-nak?", opts: ["Összeadás, kivonás, fixpontos szorzás/osztás, léptetések, logikai műveletek", "Adattárolás", "Hűtés", "Képmegjelenítés", "Hálózati kapcsolat", "Programfordítás"], correct: [0] },
+        { q: "3. Hogyan nevezzük a CPU belső tárolóit?", opts: ["Regiszterek", "Cache", "RAM", "SSD", "HDD", "Flash"], correct: [0] },
+        { q: "4. A CPU-n belül mi a szerepe a regisztereknek?", opts: ["Munkamemória a CPU-nak, ideiglenes tárolás, címképzés, állapotjellemzők", "Tartós adattárolás", "Hálózati címek tárolása", "Képek tárolása", "Hangfájlok lejátszása", "Víruskeresés"], correct: [0] },
+        { q: "5. CPU regiszterosztályok a felhasználási céljuk szerint", opts: ["Címregiszterek, Vezérlő regiszterek, Adatregiszterek", "Csak adatregiszterek", "Csak vezérlő regiszterek", "Input/Output regiszterek", "Grafikus regiszterek", "Hang regiszterek"], correct: [0] },
+        { q: "6. CPU futószalag (pipeline) fázisok sorrendben", opts: ["Instrukció címleképzés – Instrukció felhozatal – Instrukció kibocsátás – Adat cím leképzés – Adat felhozatal – Regiszterfájl írás", "Felhozatal – Írás – Olvasás", "Dekódolás – Végrehajtás", "Start – Stop", "Betöltés – Mentés", "Inicializálás – Futás – Leállítás"], correct: [0] },
+        { q: "7. CPU teljesítménymérésnél a MIPS fogalma", opts: ["Millió instrukció per szekundum", "Milliárd instrukció per szekundum", "Memória I/O per szekundum", "Monitor I/O per szekundum", "Merevlemez I/O per szekundum", "Egér I/O per szekundum"], correct: [0] },
+        { q: "8. A RISC jellemzői", opts: ["Alapvetőbb instrukciók, sok regiszter, fix kódhossz, egyszerű címzés", "Sok összetett instrukció, kevés regiszter", "Változó kódhossz", "Bonyolult címzés", "Nehéz pipeline", "Kevés regiszter"], correct: [0] },
+        { q: "9. A CISC jellemzői", opts: ["Sok összetett instrukció, kevés regiszter, bonyolult címzés, változó kódhossz", "Kevés egyszerű instrukció", "Sok regiszter", "Fix kódhossz", "Egyszerű címzés", "Könnyű pipeline"], correct: [0] },
+        { q: "10. Strukturális módszerek a processzor teljesítményének növelésére", opts: ["Ciklusszám csökkentése RISC-el, párhuzamosítás", "Órajel növelés", "Instrukciószám csökkentés", "Hűtés javítása", "Több RAM", "Nagyobb SSD"], correct: [0] },
+        { q: "11. Nem strukturális módszerek a processzor teljesítményének növelésére", opts: ["Órajel növelése, instrukciók számának csökkentése", "Párhuzamosítás", "RISC bevezetése", "Új architektúra", "Több mag", "Szélesebb sín"], correct: [0] },
+        { q: "12. Miért növeli a teljesítményt a ciklusszám csökkentése?", opts: ["Egyforma ciklusidő esetén kevesebb ciklus kevesebb időbe telik", "Mert növeli az órajelet", "Mert csökkenti a program méretét", "Mert kevesebb áramot fogyaszt", "Mert egyszerűsíti a kódot", "Mert növeli a késleltetést"], correct: [0] },
+        { q: "13. Miért növeli a teljesítményt a párhuzamosítás?", opts: ["Több feladat egyszerre történő végrehajtásával csökken a szükséges idő", "Mert növeli az órajelet", "Mert csökkenti a program méretét", "Mert kevesebb áramot fogyaszt", "Mert egyszerűsíti a kódot", "Mert növeli a késleltetést"], correct: [0] },
+        { q: "14. Miért növeli a teljesítményt az utasításszám csökkentése?", opts: ["Kevesebb utasítás kevesebb végrehajtandó ciklust jelent, így kevesebb időt vesz igénybe", "Mert növeli az órajelet", "Mert növeli a párhuzamosságot", "Mert kevesebb áramot fogyaszt", "Mert egyszerűsíti a hardvert", "Mert növeli a cache találatot"], correct: [0] },
+        { q: "15. Miért növeli a teljesítményt az órajel növelése?", opts: ["Ugyanannyi idő alatt nagyobb ciklusszám hajtható végre", "Mert csökkenti a ciklusszámot", "Mert csökkenti az utasításszámot", "Mert növeli a párhuzamosságot", "Mert csökkenti a késleltetést", "Mert növeli a memória sávszélességet"], correct: [0] },
+        { q: "16. Hogyan működnek a gyorsítótárak (cache)?", opts: ["Processzortól független, párhuzamosan dolgozik, íráskor csak cache-be ír", "A processzor helyett dolgozik", "Csak olvasásra használható", "Csak írásra használható", "A RAM helyett dolgozik", "A HDD helyett dolgozik"], correct: [0] },
+        { q: "17. Mi célt szolgálnak a gyorsítótárak?", opts: ["Ha az adat megvan benne, sokkal nagyobb sebességgel olvasható ki", "Végleges tárolás", "Biztonsági mentés", "Hálózati gyorsítás", "Grafikus gyorsítás", "Hangminőség javítása"], correct: [0] },
+        { q: "18. Neumann-elvek", opts: ["Elektronikus, külön vezérlő/végrehajtó, kettes számrendszer, közös tár, univerzális", "Tizes számrendszer", "Külön tár", "Analóg", "Nem univerzális", "Nincs vezérlő"], correct: [0] },
+        { q: "19. Neumann elvű gép számítási modellje", opts: ["Imperatív, állapotátmenet szemantikájú, közvetlen vezérlésű", "Deklaratív", "Adatvezérelt", "Funkcionális", "Logikai", "Objektumorientált"], correct: [0] },
+        { q: "20. Állapotterek a Neumann architektúránál", opts: ["Vezérlési állapottér (instrukció folyam), Adat állapottér (adatfolyam)", "Csak vezérlési", "Csak adat", "Hálózati állapottér", "Grafikus állapottér", "Fájl állapottér"], correct: [0] },
+        { q: "21. Címképző és sínvezérlő szerepe a Neumann-gépben", opts: ["Címképző: Logikai->Valós címleképzés; Sínvezérlő: Fetch, adatmozgatás", "Címképző: Adattárolás; Sínvezérlő: Hűtés", "Címképző: Grafika; Sínvezérlő: Hang", "Címképző: Hálózat; Sínvezérlő: Táp", "Nincs szerepük", "Csak a RAM-ban vannak"], correct: [0] },
+        { q: "22. CPU belső sínjeinek szerepe", opts: ["Adatfolyamatok lebonyolítása a CPU-n belül", "Hűtés", "Tápellátás", "Képmegjelenítés", "Hálózati kommunikáció", "Lemezkezelés"], correct: [0] },
+        { q: "23. Vezérlő és dekódoló egység szerepe", opts: ["Instrukciók elemzése, dekódolása, CPU működtetése", "Adattárolás", "Képalkotás", "Hangszóró vezérlés", "Nyomtatás", "Internet kapcsolat"], correct: [0] },
+        { q: "24. Miért nem Neumann-elvű az adatfolyam gép?", opts: ["Mert deklaratív és adatvezérelt (nem imperatív és nem PC vezérelt)", "Mert bináris", "Mert elektronikus", "Mert univerzális", "Mert van memóriája", "Mert van processzora"], correct: [0] },
+        { q: "25. Hiba- és eseménykezelés Neumann gépen", opts: ["Vezérlés átugrik a kezelőre, állapotmentés, majd visszatérés", "Gép leállása", "Memória törlése", "Újraindítás", "Hálózati hibaüzenet", "Nincs hibakezelés"], correct: [0] },
+        { q: "26. Hiba- és eseménykezelés adatfolyam gépen", opts: ["Hibás operáció 'hiba értéket' állít elő és továbbadja", "Vezérlés átadása", "Megszakítás generálása", "Kék halál", "Rendszerleállítás", "Nincs hibaérték"], correct: [0] },
+        { q: "27. Mit nevezünk processznek?", opts: ["Végrehajtó program futás közben", "Egy fájl a lemezen", "Egy hardver elem", "Egy hálózati eszköz", "Egy felhasználó", "Egy dokumentum"], correct: [0] },
+        { q: "28. Unix parancsértelmező 3 alapértelmezett adatfolyama", opts: ["stdin (0), stdout (1), stderr (2)", "input, output, data", "keyboard, monitor, printer", "file1, file2, file3", "net_in, net_out, net_err", "read, write, execute"], correct: [0] },
+        { q: "29. Adatfolyam átirányítás Unix-ban", opts: ["Bemenet/kimenet fájlba irányítása (<, >, >>)", "Hálózati forgalom irányítása", "Memória címzés módosítása", "Processzor órajel váltás", "Felhasználó váltás", "Rendszer leállítás"], correct: [0] },
+        { q: "30. Unix adatfolyam átirányító operátorok", opts: ["<, >, <<, >>", "+, -, *, /", "&&, ||, !", "IF, THEN, ELSE", "AND, OR, XOR", "ls, cd, pwd"], correct: [0] },
+        { q: "31. Unix parancslista operátorok jelentése", opts: ["; (soros), & (háttér), && (ha sikeres), || (ha sikertelen)", "+, -, *, /", "True, False", "Start, Stop", "Open, Close", "Read, Write"], correct: [0] },
+        { q: "32. Csővezeték (pipe) funkciója és jele", opts: ["| : Bal oldali kimenet -> Jobb oldali bemenet", "& : Háttérben futtatás", "> : Fájlba írás", "; : Soros végrehajtás", "# : Megjegyzés", "$ : Változó"], correct: [0] },
+        { q: "33. Unix fájlnév minta: '*'", opts: ["Tetszőleges számú és tetszőleges karakter", "Egyetlen karakter", "Csak számok", "Csak betűk", "Csak szóköz", "Semmi"], correct: [0] },
+        { q: "34. Unix fájlnév minta: '?'", opts: ["Bármely egyetlen karakter", "Tetszőleges számú karakter", "Csak számjegy", "Csak magánhangzó", "Csak írásjel", "A fájl vége"], correct: [0] },
+        { q: "35. Unix meta karakterek semlegesítése", opts: ["\\, ' ', \" \"", "#, %, &", "@, $, !", "(, ), {", "[, ], <", "+, -, ="], correct: [0] },
+        { q: "36. Soros sín definíciója", opts: ["Nincs minden bitnek saját vonala (bitsorozat)", "Minden bitnek saját vonala van", "Csak tápot visz", "Csak analóg jelet visz", "Csak memóriát címez", "Nincs ilyen"], correct: [0] },
+        { q: "37. Párhuzamos sín definíciója", opts: ["Minden bitnek saját vonala van", "Bitsorozatot visz", "Csak egy vezeték", "Vezeték nélküli", "Optikai", "Nincs ilyen"], correct: [0] },
+        { q: "38. Soros sín ismétlés", opts: ["Bit sorozatot visznek, nincs minden bitnek saját vonala", "Párhuzamosan mennek az adatok", "32 vezetékes", "64 vezetékes", "128 vezetékes", "Tápkábel"], correct: [0] },
+        { q: "39. Gyenge konzisztencia", opts: ["Befejezési sorrend eltérhet, de nem okoz integritási hibát", "Szigorúan azonos sorrend", "Mindig hibát okoz", "Nincs sorrend", "Csak egy szál futhat", "Nem használható"], correct: [0] },
+        { q: "40. Erős konzisztencia", opts: ["Befejezési sorrend szigorúan azonos a programozóival", "Eltérhet a sorrend", "Véletlenszerű sorrend", "Nincs garancia", "Csak olvasásnál", "Csak írásnál"], correct: [0] },
+        { q: "43. Mi a lényege a kliens-szerver koncepciónak?", opts: ["A kliens kezdeményez (kér), a szerver elvégzi a feladatot és visszaküldi az eredményt", "Egyenrangú felek (P2P)", "A szerver kezdeményez mindig", "Csak a kliens tárol adatot", "A szerver csak megjelenít", "Nincs hálózati kapcsolat"], correct: [0] },
+        { q: "44. Felhasználói felületek csoportosítása", opts: ["Grafikus (GUI) és parancsértelmezős (CLI)", "Analóg és Digitális", "Mechanikus és Elektronikus", "Hangalapú és Vizuális", "Hardveres és Szoftveres", "Helyi és Távoli"], correct: [0] },
+        { q: "45. Különbség CLI és GUI között?", opts: ["CLI: Hatékonyabb, kisebb erőforrásigényű; GUI: Kényelmesebb, nagyobb erőforrásigényű", "CLI: Lassabb; GUI: Gyorsabb", "CLI: Csak egérrel; GUI: Csak billentyűzettel", "CLI: Nincs parancsnyelv; GUI: Van parancsnyelv", "Nincs különbség", "CLI: Csak Windows; GUI: Csak Linux"], correct: [0] },
+        { q: "46. Mi a parancs fogalma CLI esetén?", opts: ["Fehér karakterekkel határolt szavak sora", "Egyetlen bináris szám", "Grafikus ikonra kattintás", "A processzor utasítása", "Hálózati csomag", "Memóriacím"], correct: [0] },
+        { q: "47. Párhuzamosság 2 fajtája", opts: ["Funkcionális és adatpárhuzamosság", "Soros és párhuzamos", "Analóg és digitális", "Szoftveres és hardveres", "Helyi és távoli", "Statikus és dinamikus"], correct: [0] },
+        { q: "48. Valódi adatfüggőség", opts: ["RAW (Read After Write)", "WAR (Write After Read)", "WAW (Write After Write)", "RAR (Read After Read)", "Random Access", "Read All"], correct: [0] },
+        { q: "49. Hamis adatfüggőség", opts: ["WAR vagy WAW", "RAW", "RAR", "Read Only", "Write Only", "Random Access"], correct: [0] },
+        { q: "50. Dinamikus vs Statikus függőség-feloldás", opts: ["Statikus: Fordító (compiler); Dinamikus: Processzor futás közben", "Statikus: Processzor; Dinamikus: Fordító", "Statikus: Lassú; Dinamikus: Gyors", "Statikus: Hardver; Dinamikus: Szoftver", "Nincs különbség", "Csak statikus létezik"], correct: [0] },
+        { q: "51. Dinamikus függőség (ablakok)", opts: ["Kibocsátási ablak (következő ciklus) és Végrehajtási ablak (még futó)", "Nyitott és Zárt ablak", "Aktív és Passzív ablak", "Input és Output ablak", "Memória és Cache ablak", "Rendszer és Felhasználói ablak"], correct: [0] },
+        { q: "52. Hasznosított párhuzamosság", opts: ["Amit a végrehajtás során érvényesíteni tudunk", "Az elméleti maximum", "A processzor magjainak száma", "A futó programok száma", "A memória mérete", "A sín sebessége"], correct: [0] },
+        { q: "53. Rendelkezésre álló párhuzamosság", opts: ["Ami a feladatból, a megoldás jellegéből adódik", "Amit a hardver korlátoz", "Amit az operációs rendszer enged", "A hálózati sávszélesség", "A lemez sebessége", "A felhasználó sebessége"], correct: [0] },
+        { q: "54. Memóriák fajtái", opts: ["ROM, RAM (SRAM, DRAM)", "HDD, SSD", "CD, DVD", "Pendrive, Flash", "Floppy, Tape", "Cache, Buffer"], correct: [0] },
+        { q: "55. Mit jelent a 'tetszőlegesség' (random) a RAM-nál?", opts: ["Egy cella elérése nem függ a többitől, bármilyen sorrendben elérhető", "Véletlenszerű adatok vannak benne", "Bármikor elromolhat", "Csak véletlenszámokat tárol", "Nem megbízható", "Sorban kell olvasni"], correct: [0] },
+        { q: "56. Különbség DRAM és SRAM között", opts: ["SRAM: Gyors, drága, flip-flop; DRAM: Lassabb, olcsóbb, kondenzátoros (frissíteni kell)", "SRAM: Lassú; DRAM: Gyors", "SRAM: Olcsó; DRAM: Drága", "SRAM: Kondenzátoros; DRAM: Flip-flop", "Nincs különbség", "SRAM: Háttértár; DRAM: Memória"], correct: [0] },
+        { q: "57. Lokalitás elve", opts: ["A programok egy időintervallumban a címtartományuknak csak egy szűk részét használják", "A memória véletlenszerű elérése", "Az adatok szétszórása a lemezen", "A hálózati forgalom eloszlása", "A processzor hűtése", "A fájlok titkosítása"], correct: [0] },
+        { q: "58. Időbeli és Térbeli lokalitás", opts: ["Időbeli: Újra használják; Térbeli: Közeli címeket", "Időbeli: Gyors; Térbeli: Lassú", "Időbeli: Órajel; Térbeli: Memória", "Időbeli: HDD; Térbeli: SSD", "Nincs különbség", "Csak elméleti fogalmak"], correct: [0] },
+        { q: "59. Cilinder (HDD)", opts: ["A lemezoldalak egymás fölötti sávjai, melyek egy fejállással elérhetők", "Egyetlen lemez", "A motor tengelye", "A vezérlő elektronika", "A csatlakozó kábel", "A tápegység"], correct: [0] },
+        { q: "60. Sáv (HDD)", opts: ["Egy koncentrikus kör a lemezoldalon", "Egyenes vonal", "Spirális vonal", "Négyzetes terület", "Háromszögletű terület", "Véletlenszerű pontok"], correct: [0] },
+        { q: "61. Szektor (HDD)", opts: ["Egy sávon belüli körcikk, az adattárolás egysége", "Egy teljes lemezoldal", "A teljes lemez", "Egy fájl", "Egy mappa", "A partíció"], correct: [0] },
+        { q: "62. TLB (Translation Lookaside Buffer) szerepe", opts: ["Asszociatív tár (cache) a virtuális-fizikai címleképzés gyorsítására", "Adattárolás", "Grafikus gyorsítás", "Hálózati címfordítás", "Lemez gyorsítótár", "Billentyűzet puffer"], correct: [0] },
+        { q: "63. Fájl fogalma", opts: ["Összetartozó adatelemek névvel ellátva, strukturált eszközön", "Egy papírlap", "Egy fizikai eszköz", "Egy hálózati kapcsolat", "Egy program futása", "Egy memória cím"], correct: [0] },
+        { q: "64. Fájlrendszer fogalma", opts: ["Blokkorientált eszközre leképzett hierarchikus struktúra, azonosítható fájlokkal", "Csak egy mappa", "A memória felépítése", "A hálózati protokoll", "Egy tömörítési eljárás", "A monitor felbontása"], correct: [0] },
+        { q: "66. Jegyzék (Directory)", opts: ["Fájl, amely más fájlokról tartalmaz bejegyzéseket (szülő-gyermek reláció)", "Egy szöveges fájl", "Egy rendszerfájl", "Egy hálózati cím", "Egy felhasználó", "Egy program"], correct: [0] },
+        { q: "67. Munkajegyzék", opts: ["Az operációs rendszer által éppen használt, kitüntetett jegyzék", "A gyökérkönyvtár", "A lomtár", "A felhasználó saját mappája", "A rendszermappa", "A hálózati mappa"], correct: [0] },
+        { q: "68. Gyökérjegyzék", opts: ["A hierarchia kiindulópontja, nincs szülője", "Az utolsó mappa", "A felhasználó mappája", "A programok mappája", "A Windows mappa", "A Linux mappa"], correct: [0] },
+        { q: "69. Szülőjegyzék", opts: ["Egy fájl vagy jegyzék szülője (a hierarchiában felette álló)", "Az alkönyvtár", "A gyökérkönyvtár", "A munkajegyzék", "A rendszergazda mappája", "A megosztott mappa"], correct: [0] },
+        { q: "70. Melyik jegyzéknek nincs szülője?", opts: ["Gyökérjegyzék", "Munkajegyzék", "Szülőjegyzék", "Alkonyvtár", "Rendszerjegyzék", "Felhasználói jegyzék"], correct: [0] },
+        { q: "71. Ösvény (Path)", opts: ["Jegyzéknevek listája, amely egy fájlt vagy jegyzéket azonosít", "A processzor adatútja", "A hálózati útvonal", "A memória címe", "Az egér mozgása", "A nyomtatási sor"], correct: [0] },
+        { q: "72. Relatív vs Abszolút ösvény", opts: ["Relatív: Munkajegyzékből indul; Abszolút: Gyökérjegyzékből indul", "Relatív: Gyökérből; Abszolút: Munkából", "Relatív: Fájlból; Abszolút: Mappából", "Nincs különbség", "Csak relatív van", "Csak abszolút van"], correct: [0] },
+        { q: "73. Hálózati osztályok", opts: ["GAN, WAN, MAN, LAN, VLAN", "A, B, C, D osztály", "IPv4, IPv6", "TCP, UDP", "HTTP, FTP", "Wired, Wireless"], correct: [0] },
+        { q: "74. Vezérlésfüggőség", opts: ["Utasítás végrehajtása függ egy másik utasítás feltételétől", "Adattól függ", "Memóriától függ", "Órajel-től függ", "Hálózattól függ", "Tápellátástól függ"], correct: [0] },
+        { q: "75. Adatfüggőség", opts: ["Utasítás végrehajtása függ egy másik által létrehozott adattól", "Vezérléstől függ", "Feltételtől függ", "Időzítéstől függ", "Felhasználótól függ", "Semmitől nem függ"], correct: [0] },
+        { q: "76. Dinamikus függőség", opts: ["Csak futásidőben válik egyértelművé (pl. feltételes logika)", "Fordításkor ismert", "Statikus", "Mindig ugyanaz", "Nem létezik", "Csak hardverhiba esetén"], correct: [0] },
+        { q: "77. Miért hamis adatfüggőség a WAR?", opts: ["Mert nem osztoznak adaton, csak a sorrend miatt van (Write After Read)", "Mert valódi", "Mert olvasás után ír", "Mert írás után olvas", "Mert adatot másol", "Mert regisztert töröl"], correct: [0] },
+        { q: "78. Hogyan oldható fel a WAR?", opts: ["Regiszter-átnevezéssel", "Cache ürítéssel", "Órajel csökkentéssel", "Újraindítással", "Várakozással", "Megszakítással"], correct: [0] },
+        { q: "79. Spekulatív kibocsátás", opts: ["Processzor előre kibocsát utasításokat, amik végrehajtása nem biztos", "Biztosan végrehajtandó utasítások", "Hibás utasítások", "Késleltetett utasítások", "Memória műveletek", "I/O műveletek"], correct: [0] },
+        { q: "80. Szekvenciális végrehajtás ciklusszáma", opts: ["CPI (Clock per Instruction)", "MIPS", "FLOPS", "RPM", "BPS", "Hz"], correct: [0] },
+        { q: "81. Hasznosított vs Rendelkezésre álló párhuzamosság", opts: ["Nem haladhatja meg a rendelkezésre állót (elméleti maximum)", "Meghaladhatja", "Egyenlő kell legyen", "Nincs összefüggés", "A hasznosított mindig nulla", "A rendelkezésre álló végtelen"], correct: [0] },
+        { q: "82. Mikor vizsgáljuk a függőséget?", opts: ["Ha az egyik utasítás függ az előző eredményétől", "Mindig", "Soha", "Csak hiba esetén", "Csak indításkor", "Csak leállításkor"], correct: [0] }
+    ];
+
+    // --- STATE ---
+    let currentState = {
+        subject: null,
+        mathMode: 'identities', 
+        mathInput: 'choice',
+        questions: [],
+        index: 0,
+        questionCount: 20, 
+        history: [], 
+        manualBuffer: "",
+        canAnswer: true,
+        hypMode: false,
+        archSelected: []
+    };
+
+    // --- INIT ---
+    function init() {
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            localStorage.theme = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+        });
+        updateSliderLimits();
+    }
+    init();
+
+    function updateSliderLimits() {
+        // Default limit logic handled in HTML min/max attributes
+    }
+
+    // --- NAVIGATION & SUBMENUS ---
+    function goHome() {
+        showScreen('home-screen');
+        currentState.subject = null;
+        currentState.history = [];
+        document.getElementById('navbar').className = "sticky top-0 z-40 bg-white/95 dark:bg-slate-800/95 backdrop-blur shadow-sm border-b border-gray-200 dark:border-slate-700 transition-colors duration-500";
+    }
+
+    function showScreen(id) {
+        ['home-screen', 'math-menu-screen', 'arch-menu-screen', 'quiz-screen', 'result-screen', 'cheat-sheet-modal'].forEach(s => {
+            document.getElementById(s).classList.add('hidden');
+        });
+        document.getElementById(id).classList.remove('hidden');
+        window.scrollTo(0,0);
+    }
+
+    function showMathMenu() { showScreen('math-menu-screen'); }
+    function showArchMenu() { showScreen('arch-menu-screen'); }
+
+    function selectSubject(subj) {
+        if (subj === 'math') showMathMenu();
+        else showArchMenu();
+    }
+
+    function setMathInputMode(mode) {
+        currentState.mathInput = mode;
+        const btnChoice = document.getElementById('math-mode-choice-btn');
+        const btnManual = document.getElementById('math-mode-manual-btn');
+        const activeClass = "flex-1 py-3 px-4 rounded-xl border-2 border-blue-500 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 font-bold transition shadow-sm hover:shadow-md";
+        const inactiveClass = "flex-1 py-3 px-4 rounded-xl border-2 border-gray-200 dark:border-slate-600 text-gray-600 dark:text-gray-400 font-medium transition hover:border-blue-400";
+        
+        if (mode === 'choice') {
+            btnChoice.className = activeClass; btnManual.className = inactiveClass;
+        } else {
+            btnManual.className = activeClass; btnChoice.className = inactiveClass;
+        }
+    }
+
+    // --- CHEAT SHEETS ---
+    function showMathCheatSheet() {
+        const contentDiv = document.getElementById('cheat-sheet-content');
+        document.getElementById('cheat-sheet-title').innerText = "Deriválási Alapazonosságok";
+        
+        let html = `
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
+                    <thead class="bg-gray-50 dark:bg-slate-700">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">Függvény f(x)</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider">Derivált f'(x)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white dark:bg-slate-800 divide-y divide-gray-200 dark:divide-gray-700">
+        `;
+        
+        mathIdentities.forEach(item => {
+            html += `
+                <tr>
+                    <td class="px-6 py-4 whitespace-nowrap text-lg font-medium text-gray-900 dark:text-white math-font">${item.q}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-lg text-blue-600 dark:text-blue-400 math-font">${item.a}</td>
+                </tr>
+            `;
+        });
+        
+        html += `</tbody></table></div>`;
+        contentDiv.innerHTML = html;
+        
+        document.getElementById('cheat-sheet-modal').classList.remove('hidden');
+    }
+
+    function showArchCheatSheet() {
+        const contentDiv = document.getElementById('cheat-sheet-content');
+        document.getElementById('cheat-sheet-title').innerText = "Architektúra Kérdések és Válaszok";
+        
+        let html = `<div class="space-y-6">`;
+        
+        archQuestionsPool.forEach((item) => {
+            const correctAnswers = item.correct.map(i => item.opts[i]).join("</li><li class='flex items-start'><span class='material-symbols-outlined text-green-500 mr-2 text-sm pt-1'>check</span>");
+            
+            html += `
+                <div class="bg-gray-50 dark:bg-slate-700/50 rounded-xl p-4 border border-gray-200 dark:border-slate-600">
+                    <h3 class="font-bold text-lg text-gray-800 dark:text-white mb-2">${item.q}</h3>
+                    <ul class="list-none space-y-1 text-gray-600 dark:text-gray-300">
+                        <li class="flex items-start"><span class="material-symbols-outlined text-green-500 mr-2 text-sm pt-1">check</span>${correctAnswers}</li>
+                    </ul>
+                </div>
+            `;
+        });
+        
+        html += `</div>`;
+        contentDiv.innerHTML = html;
+        
+        document.getElementById('cheat-sheet-modal').classList.remove('hidden');
+    }
+
+    function closeCheatSheet() {
+        document.getElementById('cheat-sheet-modal').classList.add('hidden');
+    }
+
+    // --- QUIZ LOGIC ---
+    function startMathQuiz(mode) {
+        currentState.subject = 'math';
+        currentState.mathMode = mode;
+        currentState.questionCount = parseInt(document.getElementById('math-slider').value);
+        
+        let pool = mode === 'identities' ? [...mathIdentities] : [...mathPractice];
+        startQuizCommon(pool, mode === 'identities' ? "Matematika: Azonosságok" : "Matematika: Gyakorlás");
+    }
+
+    function startArchQuiz() {
+        currentState.subject = 'arch';
+        currentState.questionCount = parseInt(document.getElementById('arch-slider').value);
+        startQuizCommon([...archQuestionsPool], "Architektúrák");
+    }
+
+    function startQuizCommon(pool, title) {
+        let finalQuestions = [];
+        if (pool.length >= currentState.questionCount) {
+            finalQuestions = shuffleArray([...pool]).slice(0, currentState.questionCount);
+        } else {
+            while (finalQuestions.length < currentState.questionCount) {
+                const remaining = currentState.questionCount - finalQuestions.length;
+                const chunk = shuffleArray([...pool]).slice(0, Math.min(remaining, pool.length));
+                finalQuestions = finalQuestions.concat(chunk);
+            }
+        }
+        
+        currentState.questions = finalQuestions.map(q => ({ ...q })); 
+        currentState.index = 0;
+        currentState.history = [];
+        document.getElementById('quiz-subject-title').innerText = title;
+        
+        showScreen('quiz-screen');
+        renderQuestion();
+    }
+
+    function goBack() {
+        if (currentState.index > 0) {
+            currentState.index--;
+            renderQuestion();
+        }
+    }
+
+    function resetQuizUI() {
+        document.getElementById('feedback-modal').classList.add('hidden');
+        document.getElementById('math-hint-text').classList.add('hidden');
+        document.getElementById('multi-select-hint').classList.add('hidden');
+        document.getElementById('options-grid-math').classList.add('hidden');
+        document.getElementById('options-grid-arch').classList.add('hidden');
+        document.getElementById('manual-input-area').classList.add('hidden');
+        document.getElementById('arch-submit-area').classList.add('hidden');
+        document.getElementById('btn-back').disabled = (currentState.index === 0);
+        
+        const archBtn = document.getElementById('btn-arch-action');
+        archBtn.innerHTML = 'Ellenőrzés <span class="material-symbols-outlined ml-2">check_circle</span>';
+        archBtn.onclick = checkArchAnswer;
+        archBtn.classList.remove('bg-blue-600', 'hover:bg-blue-700');
+        archBtn.classList.add('bg-red-600', 'hover:bg-red-700');
+
+        currentState.archSelected = [];
+        currentState.manualBuffer = "";
+    }
+
+    function renderQuestion() {
+        resetQuizUI();
+        const q = currentState.questions[currentState.index];
+        const hist = currentState.history[currentState.index];
+        currentState.canAnswer = !hist; 
+
+        document.getElementById('question-content').innerHTML = q.q;
+        updateStats();
+
+        if (currentState.subject === 'math') renderMathUI(q, hist);
+        else renderArchUI(q, hist);
+    }
+
+    function renderMathUI(q, hist) {
+        document.getElementById('math-hint-text').classList.remove('hidden');
+        document.getElementById('btn-help').classList.remove('hidden');
+        
+        if (currentState.mathInput === 'choice') {
+            const grid = document.getElementById('options-grid-math');
+            grid.classList.remove('hidden');
+            grid.className = "grid grid-cols-1 md:grid-cols-2 gap-4";
+            grid.innerHTML = '';
+            
+            if (!q.permutedOptions) {
+                let pool = q.distractors ? q.distractors : mathIdentities.filter(i => i.q !== q.q).map(o => o.a);
+                let opts = [{ html: q.a, correct: true }];
+                shuffleArray([...pool]).slice(0,3).forEach(d => opts.push({ html: d, correct: false }));
+                shuffleArray(opts); 
+                q.permutedOptions = opts;
+            }
+
+            q.permutedOptions.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "bg-white dark:bg-slate-700 border-2 border-gray-100 dark:border-slate-600 rounded-xl p-4 flex justify-center items-center min-h-[80px] hover:border-blue-400 transition shadow-sm text-lg math-font break-all";
+                btn.innerHTML = opt.html;
+                
+                if (hist) {
+                    btn.disabled = true;
+                    btn.classList.add('opacity-50', 'cursor-not-allowed');
+                    if (opt.correct) btn.classList.add('bg-green-100', 'border-green-500', 'dark:bg-green-900/30');
+                    else if (hist.selectedIdx === idx && !opt.correct) btn.classList.add('bg-red-100', 'border-red-500', 'dark:bg-red-900/30');
+                } else {
+                    btn.onclick = () => checkMathChoice(btn, opt.correct, idx);
+                }
+                grid.appendChild(btn);
+            });
+        } else {
+            document.getElementById('manual-input-area').classList.remove('hidden');
+            if (hist) {
+                document.getElementById('manual-display-text').innerText = hist.userAnswer || "Nincs válasz";
+            } else {
+                updateManualDisplay();
+            }
+        }
+    }
+
+    function renderArchUI(q, hist) {
+        if (q.correct.length > 1) document.getElementById('multi-select-hint').classList.remove('hidden');
+        
+        const grid = document.getElementById('options-grid-arch');
+        grid.classList.remove('hidden');
+        grid.className = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3";
+        grid.innerHTML = '';
+        document.getElementById('arch-submit-area').classList.remove('hidden');
+
+        if (!q.shuffledArchOptions) {
+            let combined = q.opts.map((text, originalIdx) => ({
+                text: text,
+                isCorrect: q.correct.includes(originalIdx)
+            }));
+            shuffleArray(combined);
+            q.shuffledArchOptions = combined;
+        }
+        
+        q.shuffledArchOptions.forEach((optObj, currentIdx) => {
+            const btn = document.createElement('button');
+            btn.className = "arch-opt-btn bg-white dark:bg-slate-700 border-2 border-gray-100 dark:border-slate-600 rounded-xl p-4 flex items-center min-h-[70px] hover:border-red-400 transition shadow-sm text-left relative";
+            
+            if (hist) {
+                btn.disabled = true;
+                btn.classList.add('opacity-50', 'cursor-not-allowed');
+                
+                const isUserSelected = hist.selectedIndices.includes(currentIdx);
+                const isActuallyCorrect = optObj.isCorrect;
+                
+                if (isActuallyCorrect) {
+                    btn.classList.add('ring-2', 'ring-green-500', 'opacity-100');
+                    btn.style.borderColor = "#22c55e";
+                }
+                if (isUserSelected && !isActuallyCorrect) {
+                    btn.classList.add('ring-2', 'ring-red-500', 'opacity-100');
+                    btn.style.borderColor = "#ef4444";
+                }
+                
+                btn.innerHTML = `
+                    <div class="checkbox-wrapper ${isUserSelected ? 'selected' : ''}">
+                        <div class="custom-checkbox ${isUserSelected ? 'bg-current after:content-[\'✓\'] text-gray-600' : ''}"></div>
+                    </div>
+                    <span class="text-sm md:text-base font-medium text-gray-700 dark:text-gray-200">${optObj.text}</span>
+                `;
+            } else {
+                const isSelected = currentState.archSelected.includes(currentIdx);
+                if (isSelected) {
+                    btn.classList.add('border-red-500','bg-red-50','dark:bg-red-900/20');
+                }
+
+                btn.innerHTML = `
+                    <div class="checkbox-wrapper ${isSelected ? 'selected' : ''}">
+                        <div class="custom-checkbox text-red-600 dark:text-red-400"></div>
+                    </div>
+                    <span class="text-sm md:text-base font-medium text-gray-700 dark:text-gray-200">${optObj.text}</span>
+                `;
+                btn.onclick = () => toggleArchSelection(btn, currentIdx);
+            }
+            grid.appendChild(btn);
+        });
+
+        const archBtn = document.getElementById('btn-arch-action');
+        if (hist) {
+            archBtn.innerHTML = 'Előre <span class="material-symbols-outlined ml-2">arrow_forward</span>';
+            archBtn.onclick = goForward;
+            archBtn.classList.remove('bg-red-600', 'hover:bg-red-700');
+            archBtn.classList.add('bg-blue-600', 'hover:bg-blue-700');
+        }
+    }
+
+    function goForward() {
+        if (currentState.index < currentState.questions.length - 1) {
+            currentState.index++;
+            renderQuestion();
+        } else {
+            finishQuiz();
+        }
+    }
+
+    // --- CHECK LOGIC ---
+    function checkMathChoice(btn, isCorrect, idx) {
+        if (!currentState.canAnswer) return;
+        saveHistory({ selectedIdx: idx, isCorrect: isCorrect });
+        showCentralFeedback(isCorrect, currentState.questions[currentState.index].a, 'math');
+    }
+
+    function checkManualAnswer() {
+        if (!currentState.canAnswer) return;
+        const q = currentState.questions[currentState.index];
+        const input = currentState.manualBuffer.replace(/\s/g, '').toLowerCase();
+        const isValid = q.manual.some(v => v.replace(/\s/g, '').toLowerCase() === input);
+        saveHistory({ userAnswer: currentState.manualBuffer, isCorrect: isValid });
+        showCentralFeedback(isValid, q.a, 'math');
+    }
+
+    function checkArchAnswer() {
+        if (!currentState.canAnswer) return;
+        if (currentState.archSelected.length === 0) return;
+
+        const q = currentState.questions[currentState.index];
+        const selectedIndices = currentState.archSelected;
+        
+        const isCorrect = q.shuffledArchOptions.every((opt, idx) => {
+            const isSelected = selectedIndices.includes(idx);
+            return isSelected === opt.isCorrect;
+        });
+
+        saveHistory({ selectedIndices: [...selectedIndices], isCorrect: isCorrect });
+        
+        const correctTexts = q.shuffledArchOptions.filter(o => o.isCorrect).map(o => o.text);
+        const solutionText = correctTexts.join("<br>• ");
+        
+        showCentralFeedback(isCorrect, `<div class='text-left text-sm mt-2'>• ${solutionText}</div>`, 'arch');
+    }
+
+    function saveHistory(data) {
+        currentState.history[currentState.index] = data;
+        currentState.canAnswer = false;
+    }
+
+    // --- FEEDBACK ---
+    function showCentralFeedback(isCorrect, solutionHtml, type) {
+        const modal = document.getElementById('feedback-modal');
+        const icon = document.getElementById('feedback-icon');
+        const title = document.getElementById('feedback-title');
+        const msg = document.getElementById('feedback-message');
+        const reviewBtn = document.getElementById('feedback-review-btn');
+        
+        modal.classList.remove('hidden');
+        const color = isCorrect ? 'green' : 'red';
+        
+        icon.innerText = isCorrect ? "check_circle" : "cancel";
+        icon.className = `material-symbols-outlined text-6xl text-${color}-500 animate-bounce-short`;
+        title.innerText = isCorrect ? "Helyes!" : "Nem jó...";
+        title.className = `text-3xl font-bold mb-2 text-${color}-600`;
+        
+        if (isCorrect) {
+            msg.innerHTML = "Szép munka!";
+            reviewBtn.classList.add('hidden');
+        } else {
+            msg.innerHTML = type === 'math' 
+                ? `A helyes megoldás:<br><span class="math-font text-2xl font-bold mt-2 block text-gray-800 dark:text-gray-100">${solutionHtml}</span>`
+                : `A helyes megoldás(ok):${solutionHtml}`;
+            reviewBtn.classList.remove('hidden');
+        }
+        updateStats();
+    }
+
+    function handleFeedbackNext() {
+        document.getElementById('feedback-modal').classList.add('hidden');
+        goForward();
+    }
+
+    function handleFeedbackReview() {
+        document.getElementById('feedback-modal').classList.add('hidden');
+        renderQuestion();
+    }
+
+    // --- MISC UTILS ---
+    function updateStats() {
+        const score = currentState.history.filter(h => h && h.isCorrect).length;
+        document.getElementById('score-display').innerText = score;
+        document.getElementById('question-counter').innerText = `${currentState.index + 1}/${currentState.questions.length}`;
+        document.getElementById('progress-bar').style.width = `${((currentState.index)/currentState.questions.length)*100}%`;
+    }
+
+    function finishQuiz() {
+        showScreen('result-screen');
+        const score = currentState.history.filter(h => h && h.isCorrect).length;
+        const total = currentState.questions.length;
+        const pct = Math.round((score / total) * 100);
+        document.getElementById('final-score').innerText = `${score}/${total}`;
+        document.getElementById('final-percent').innerText = `${pct}%`;
+    }
+
+    function typeKey(val) { if(currentState.canAnswer) { currentState.manualBuffer += val; updateManualDisplay(); } }
+    function typeFunctionKey(base) { if(currentState.canAnswer) { currentState.manualBuffer += (currentState.hypMode ? base+'h' : base); updateManualDisplay(); } }
+    function backspace() { if(currentState.canAnswer) { currentState.manualBuffer = currentState.manualBuffer.slice(0, -1); updateManualDisplay(); } }
+    function clearInput() { currentState.manualBuffer = ""; updateManualDisplay(); }
+    function updateManualDisplay() { document.getElementById('manual-display-text').innerText = currentState.manualBuffer; }
+    function toggleHypMode() { 
+        currentState.hypMode = !currentState.hypMode; 
+        const ids = ['sin','cos','tan','cot'];
+        const btn = document.getElementById('hyp-toggle-btn');
+        if(currentState.hypMode) {
+            btn.classList.add('ring-2', 'ring-yellow-500');
+            ids.forEach(id => document.getElementById('btn-'+id).innerText = id+'h');
+        } else {
+            btn.classList.remove('ring-2', 'ring-yellow-500');
+            ids.forEach(id => document.getElementById('btn-'+id).innerText = id);
+        }
+    }
+    
+    function toggleArchSelection(btn, idx) {
+        if(!currentState.canAnswer) return;
+        const cb = btn.querySelector('.custom-checkbox');
+        if(currentState.archSelected.includes(idx)) {
+            currentState.archSelected = currentState.archSelected.filter(i=>i!==idx);
+            btn.classList.remove('border-red-500','bg-red-50','dark:bg-red-900/20');
+            cb.parentElement.classList.remove('selected');
+        } else {
+            currentState.archSelected.push(idx);
+            btn.classList.add('border-red-500','bg-red-50','dark:bg-red-900/20');
+            cb.parentElement.classList.add('selected');
+        }
+    }
+
+    function downloadPage() {
+        const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'UniLearn_Kviz.html';
+        a.click();
+    }
+    function toggleFullScreen() { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+    function showHelpImmediate() {
+        const q = currentState.questions[currentState.index];
+        const t = document.getElementById('toast');
+        document.getElementById('toast-title').innerText = "Súgó";
+        document.getElementById('toast-msg').innerText = q.rule || "Nincs elérhető tipp.";
+        t.classList.remove('opacity-0');
+        setTimeout(()=>t.classList.add('opacity-0'), 3000);
+    }
+</script>
+
+</body></html>
